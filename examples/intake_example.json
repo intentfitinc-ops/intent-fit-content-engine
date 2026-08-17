@@ -1,0 +1,13 @@
+{
+  "name": "Sample Athlete",
+  "age": 34,
+  "goal": "muscle_gain",
+  "experience": 2,
+  "days_per_week": 4,
+  "session_minutes": 60,
+  "equipment": ["dumbbells", "barbell", "bench", "pullup_bar", "cardio_machine"],
+  "limitations": ["shoulder"],
+  "low_impact_only": false,
+  "start_date": "2026-09-01",
+  "bodyweight_lb": 185
+}
